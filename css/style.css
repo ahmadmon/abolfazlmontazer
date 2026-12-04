@@ -1,34 +1,8 @@
 /* ==========================================================================
    Fonts
+   Vazir is defined in css/fonts.css (embedded as data URIs so the page also
+   works when opened directly via file:// without CORS font errors).
    ========================================================================== */
-@font-face {
-  font-family: 'Vazir';
-  font-style: normal;
-  font-weight: 400;
-  font-display: swap;
-  src: url('../assets/fonts/vazir-farsi-digit/Vazir-Regular-FD-WOL-UI.woff2') format('woff2');
-}
-@font-face {
-  font-family: 'Vazir';
-  font-style: normal;
-  font-weight: 500;
-  font-display: swap;
-  src: url('../assets/fonts/vazir-farsi-digit/Vazir-Medium-FD-WOL-UI.woff2') format('woff2');
-}
-@font-face {
-  font-family: 'Vazir';
-  font-style: normal;
-  font-weight: 700;
-  font-display: swap;
-  src: url('../assets/fonts/vazir-farsi-digit/Vazir-Bold-FD-WOL-UI.woff2') format('woff2');
-}
-@font-face {
-  font-family: 'Vazir';
-  font-style: normal;
-  font-weight: 900;
-  font-display: swap;
-  src: url('../assets/fonts/vazir-farsi-digit/Vazir-Bold-FD-WOL-UI.woff2') format('woff2');
-}
 
 /* ==========================================================================
    Design tokens
