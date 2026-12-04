@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="750" viewBox="0 0 1200 750" role="img" aria-label="پیش‌نمایش پروژه آموزش موسیقی">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#102C4D"/>
+      <stop offset="0.55" stop-color="#14477A"/>
+      <stop offset="1" stop-color="#1769AA"/>
+    </linearGradient>
+    <linearGradient id="note" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8ECBFF"/>
+      <stop offset="1" stop-color="#3E8ED0"/>
+    </linearGradient>
+    <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse">
+      <path d="M44 0H0V44" fill="none" stroke="#FFFFFF" stroke-opacity="0.05"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="750" fill="url(#bg)"/>
+  <rect width="1200" height="750" fill="url(#grid)"/>
+  <circle cx="1010" cy="120" r="230" fill="#FFFFFF" opacity="0.05"/>
+  <circle cx="150" cy="660" r="280" fill="#FFFFFF" opacity="0.04"/>
+
+  <g transform="translate(150,120)">
+    <rect width="900" height="510" rx="26" fill="#FFFFFF" opacity="0.97"/>
+    <rect width="900" height="58" rx="26" fill="#F4F7FB"/>
+    <rect y="40" width="900" height="18" fill="#F4F7FB"/>
+    <circle cx="34" cy="29" r="7" fill="#FF7A7A"/>
+    <circle cx="58" cy="29" r="7" fill="#FFCF66"/>
+    <circle cx="82" cy="29" r="7" fill="#43D19E"/>
+    <rect x="128" y="17" width="360" height="24" rx="12" fill="#E4ECF6"/>
+
+    <g transform="translate(64,96)">
+      <rect width="772" height="200" rx="18" fill="#F4F8FD"/>
+      <g transform="translate(70,46)" fill="url(#note)">
+        <circle cx="26" cy="92" r="22"/>
+        <rect x="44" y="10" width="11" height="84" rx="5"/>
+        <path d="M55 10 C92 18 104 42 108 66 L97 68 C92 48 80 30 55 24 Z"/>
+        <circle cx="146" cy="74" r="22"/>
+        <rect x="164" y="-8" width="11" height="84" rx="5"/>
+        <path d="M175 -8 C212 0 224 24 228 48 L217 50 C212 30 200 12 175 6 Z"/>
+        <path d="M55 10 L175 -8 L175 6 L55 24 Z" opacity="0.85"/>
+      </g>
+      <g transform="translate(400,54)">
+        <rect width="300" height="18" rx="9" fill="#102C4D" opacity="0.85"/>
+        <rect y="42" width="240" height="12" rx="6" fill="#718096" opacity="0.55"/>
+        <rect y="72" width="270" height="12" rx="6" fill="#718096" opacity="0.4"/>
+        <rect y="108" width="120" height="34" rx="17" fill="#1769AA"/>
+      </g>
+    </g>
+
+    <g transform="translate(64,330)">
+      <rect width="240" height="128" rx="16" fill="#F4F8FD"/>
+      <rect x="24" y="26" width="130" height="14" rx="7" fill="#102C4D" opacity="0.8"/>
+      <rect x="24" y="56" width="192" height="10" rx="5" fill="#718096" opacity="0.45"/>
+      <rect x="24" y="80" width="160" height="10" rx="5" fill="#718096" opacity="0.35"/>
+      <rect x="24" y="104" width="70" height="10" rx="5" fill="#1769AA" opacity="0.7"/>
+    </g>
+    <g transform="translate(330,330)">
+      <rect width="240" height="128" rx="16" fill="#F4F8FD"/>
+      <rect x="24" y="26" width="150" height="14" rx="7" fill="#102C4D" opacity="0.8"/>
+      <rect x="24" y="56" width="192" height="10" rx="5" fill="#718096" opacity="0.45"/>
+      <rect x="24" y="80" width="120" height="10" rx="5" fill="#718096" opacity="0.35"/>
+      <rect x="24" y="104" width="70" height="10" rx="5" fill="#1769AA" opacity="0.7"/>
+    </g>
+    <g transform="translate(596,330)">
+      <rect width="240" height="128" rx="16" fill="#F4F8FD"/>
+      <rect x="24" y="26" width="120" height="14" rx="7" fill="#102C4D" opacity="0.8"/>
+      <rect x="24" y="56" width="192" height="10" rx="5" fill="#718096" opacity="0.45"/>
+      <rect x="24" y="80" width="150" height="10" rx="5" fill="#718096" opacity="0.35"/>
+      <rect x="24" y="104" width="70" height="10" rx="5" fill="#1769AA" opacity="0.7"/>
+    </g>
+  </g>
+
+  <text x="600" y="700" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="600" fill="#FFFFFF" opacity="0.92">amuzeshmusic.ir</text>
+  <text x="600" y="730" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" letter-spacing="4" fill="#FFFFFF" opacity="0.5">PROJECT PREVIEW</text>
+</svg>
