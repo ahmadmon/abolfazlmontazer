@@ -105,7 +105,7 @@ window.PORTFOLIO_DATA = {
       desc: 'وب‌سایت اختصاصی با تمرکز بر معرفی خدمات و ارتباط با مراجعین.',
       tech: ['Laravel', 'PHP', 'MySQL'],
       url: 'https://drnassimahmadi.com/',
-      image: 'assets/images/project-drnassim.jpg',
+      image: 'assets/images/project-drnassim.webp',
       domain: 'drnassimahmadi.com',
       featured: true
     },
@@ -115,7 +115,7 @@ window.PORTFOLIO_DATA = {
       desc: 'سامانه مدیریت درخواست‌ها و اتصال کاربران به تعمیرکاران.',
       tech: ['Laravel', 'REST API', 'MySQL'],
       url: 'https://11818.ir/',
-      image: 'assets/images/project-11818.jpg',
+      image: 'assets/images/project-11818.webp',
       domain: '11818.ir'
     },
     {
@@ -124,7 +124,7 @@ window.PORTFOLIO_DATA = {
       desc: 'وب‌سایت معرفی و بازاریابی ویلا با تمرکز بر تجربه کاربری.',
       tech: ['Laravel', 'Bootstrap', 'MySQL'],
       url: 'https://beh-roozvila.com/',
-      image: 'assets/images/project-behroozvila.jpg',
+      image: 'assets/images/project-behroozvila.webp',
       domain: 'beh-roozvila.com'
     },
     {
