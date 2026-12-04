@@ -1,0 +1,352 @@
+/* =============================================
+   کارشناسی خرید / فروش — فرم عمومی
+   ============================================= */
+
+/* ---------- Header ---------- */
+.ex-header {
+    border-bottom: 1px solid var(--border-color);
+    padding-bottom: 0.8rem;
+}
+
+.ex-page-title {
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: var(--main-txt-color);
+}
+
+.ex-page-subtitle {
+    font-size: 0.85rem;
+    color: #888;
+}
+
+.ex-learn-link {
+    font-size: 0.8rem;
+    color: var(--main-red);
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.ex-learn-link:hover {
+    color: var(--red-btn-hover);
+}
+
+/* ---------- Form ---------- */
+.ex-form {
+    background: var(--card-color);
+    border: 1px solid var(--border-color);
+    border-radius: 14px;
+    padding: 1.2rem;
+}
+
+.ex-form-section {
+    border-bottom: 1px dashed var(--border-color);
+    padding-bottom: 1.1rem;
+    margin-bottom: 1.1rem;
+}
+
+.ex-form-section:last-of-type {
+    border-bottom: none;
+}
+
+.ex-form-title {
+    font-size: 0.95rem;
+    font-weight: 700;
+    color: var(--main-txt-color);
+    margin-bottom: 0.9rem;
+}
+
+.ex-label {
+    font-size: 0.82rem;
+    color: var(--main-txt-color);
+    font-weight: 500;
+}
+
+/* ---------- Type Cards ---------- */
+.ex-type-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+    padding: 1rem 0.7rem;
+    background-color: var(--second-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    cursor: pointer;
+    text-align: center;
+    transition: all 0.2s;
+    height: 100%;
+}
+
+.ex-type-card:hover {
+    border-color: var(--main-red);
+}
+
+.ex-type-card.active {
+    border-color: var(--main-red);
+    background-color: rgba(206, 56, 68, 0.12);
+    box-shadow: 0 0 0 1px var(--main-red);
+}
+
+.ex-type-icon {
+    width: 52px;
+    height: 52px;
+    border-radius: 50%;
+    background-color: rgba(206, 56, 68, 0.14);
+    color: var(--main-red);
+    font-size: 1.4rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.ex-type-title {
+    font-size: 0.86rem;
+    font-weight: 700;
+    color: var(--main-txt-color);
+}
+
+.ex-type-desc {
+    font-size: 0.72rem;
+    color: #999;
+    line-height: 1.6;
+}
+
+/* ---------- Inputs ---------- */
+.ex-input-wrap {
+    position: relative;
+}
+
+.ex-input-wrap > i {
+    position: absolute;
+    right: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #777;
+    font-size: 1rem;
+    z-index: 2;
+}
+
+.ex-input-wrap .form-control,
+.ex-input-wrap .form-select,
+.ex-textarea {
+    background-color: var(--second-bg);
+    border: 1px solid var(--border-color);
+    color: var(--main-txt-color);
+    border-radius: 10px;
+    padding-right: 2.4rem;
+    font-size: 0.88rem;
+}
+
+.ex-input-wrap .form-select {
+    padding-right: 2.4rem;
+}
+
+.ex-input-wrap .form-control::placeholder,
+.ex-textarea::placeholder {
+    color: #888;
+}
+
+.ex-input-wrap .form-control:focus,
+.ex-input-wrap .form-select:focus,
+.ex-textarea:focus {
+    box-shadow: none;
+    border-color: var(--main-red);
+    background-color: var(--second-bg);
+    color: var(--main-txt-color);
+}
+
+.ex-textarea {
+    padding-right: 1rem;
+}
+
+/* ---------- Captcha ---------- */
+.ex-captcha-box {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    background-color: var(--second-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 10px;
+    padding: 0.35rem 0.7rem;
+    direction: ltr;
+}
+
+.ex-captcha-text {
+    font-family: monospace;
+    font-size: 1.3rem;
+    font-weight: 700;
+    letter-spacing: 4px;
+    color: var(--main-red);
+    user-select: none;
+    text-decoration: line-through;
+    opacity: 0.85;
+}
+
+.ex-captcha-refresh {
+    background: transparent;
+    border: none;
+    color: #777;
+    font-size: 1.1rem;
+    padding: 4px 8px;
+    transition: color 0.2s;
+}
+
+.ex-captcha-refresh:hover {
+    color: var(--main-red);
+}
+
+/* ---------- Submit ---------- */
+.ex-submit-btn {
+    background-color: var(--main-red);
+    border: none;
+    color: #fff;
+    font-size: 0.95rem;
+    font-weight: 600;
+    border-radius: 12px;
+    padding: 0.8rem;
+    transition: background-color 0.2s;
+}
+
+.ex-submit-btn:hover {
+    background-color: var(--red-btn-hover);
+    color: #fff;
+}
+
+.ex-note {
+    font-size: 0.78rem;
+    color: #888;
+}
+
+/* ---------- Side Boxes ---------- */
+.ex-benefit-box,
+.ex-price-box {
+    background: var(--card-color);
+    border: 1px solid var(--border-color);
+    border-radius: 14px;
+    padding: 1rem 1.1rem;
+}
+
+.ex-side-title {
+    font-size: 0.95rem;
+    font-weight: 700;
+    color: var(--main-txt-color);
+}
+
+.ex-benefit-item {
+    padding: 0.6rem 0;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.ex-benefit-item:last-child {
+    border-bottom: none;
+    padding-bottom: 0.2rem;
+}
+
+.ex-benefit-icon {
+    width: 42px;
+    height: 42px;
+    flex-shrink: 0;
+    border-radius: 12px;
+    background-color: rgba(206, 56, 68, 0.12);
+    color: var(--main-red);
+    font-size: 1.2rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.ex-benefit-title {
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--main-txt-color);
+    margin-bottom: 2px;
+}
+
+.ex-benefit-desc {
+    font-size: 0.75rem;
+    color: #999;
+    line-height: 1.6;
+}
+
+/* ---------- Price ---------- */
+.ex-price-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    padding: 0.65rem 0;
+    border-bottom: 1px dashed var(--border-color);
+    font-size: 0.83rem;
+    color: var(--main-txt-color);
+}
+
+.ex-price-row:last-of-type {
+    border-bottom: none;
+}
+
+.ex-price-value {
+    font-weight: 700;
+    color: var(--main-red);
+    white-space: nowrap;
+}
+
+.ex-price-value small {
+    font-weight: 400;
+    color: #999;
+    font-size: 0.72rem;
+}
+
+.ex-price-note {
+    font-size: 0.72rem;
+    color: #888;
+    margin-top: 0.6rem;
+}
+
+/* ---------- Reviews ---------- */
+.ex-review-item {
+    padding: 0.7rem 0;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.ex-review-item:last-child {
+    border-bottom: none;
+    padding-bottom: 0.2rem;
+}
+
+.ex-review-name {
+    font-size: 0.83rem;
+    font-weight: 600;
+    color: var(--main-txt-color);
+}
+
+.ex-review-city {
+    font-size: 0.72rem;
+    color: #888;
+    font-weight: 400;
+}
+
+.ex-review-stars {
+    color: #ffb400;
+    font-size: 0.75rem;
+}
+
+.ex-review-text {
+    font-size: 0.78rem;
+    color: #aaa;
+    line-height: 1.7;
+    font-style: italic;
+}
+
+/* ---------- Responsive ---------- */
+@media (min-width: 768px) {
+    .ex-form {
+        padding: 1.6rem;
+    }
+}
+
+@media (max-width: 576px) {
+    .ex-page-title {
+        font-size: 1.15rem;
+    }
+}

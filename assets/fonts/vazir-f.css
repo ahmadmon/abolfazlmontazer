@@ -1,0 +1,29 @@
+
+@font-face {
+    font-family: 'vazir-f';
+    font-style: normal;
+    font-weight: 400;
+    src: url('vazir-farsi-digit/Vazir-Regular-FD-WOL-UI.woff2');
+}
+@font-face {
+    font-family: 'vazir-f';
+    font-style: normal;
+    font-weight: 500;
+    src: url('vazir-farsi-digit/Vazir-Medium-FD-WOL-UI.woff2');
+}
+
+@font-face {
+    font-family: 'vazir-f';
+    font-style: bold;
+    font-weight: 900;
+    src: url('vazir-farsi-digit/Vazir-Bold-FD-WOL-UI.woff2');
+}
+
+
+/* .vazir{
+    font-family: 'vazir-f' !important;
+} */
+
+body{
+    font-family: 'vazir-f' !important;
+}

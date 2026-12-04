@@ -1,0 +1,229 @@
+.main-img-wrap {
+    width: 100%;
+    height: 260px;
+    background: var(--bs-secondary-bg);
+    border-radius: var(--bs-border-radius-lg);
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.main-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: opacity 0.2s ease;
+}
+
+/* تامبنیل‌ها - اسکرول افقی بدون scrollbar */
+.thumb-scroll {
+    display: flex;
+    flex-wrap: nowrap;
+    gap: 0.5rem;
+    overflow-x: auto;
+    overflow-y: hidden;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+    padding-bottom: 4px;
+}
+
+.thumb-scroll::-webkit-scrollbar {
+    display: none;
+}
+
+.thumb-item {
+    flex: 0 0 auto;
+    width: 72px;
+    height: 56px;
+    border-radius: 8px;
+    overflow: hidden;
+    cursor: pointer;
+    border: 2px solid transparent;
+    transition: border-color 0.2s;
+}
+
+.thumb-item.active {
+    border-color: var(--bs-primary);
+}
+
+.thumb-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.thumb-item:hover {
+    transform: translateY(-2px);
+}
+
+/* ===== Price Box ===== */
+.price-card {
+    border-radius: .75rem;
+    transition: box-shadow .2s;
+    background-image: var(--card-color);
+    color: var(--main-txt-color) !important;
+}
+
+.price-card:hover {
+    box-shadow: 0 4px 16px rgba(0, 0, 0, .08);
+}
+
+/* ===== Spec Table ===== */
+.spec-table td {
+    padding: .45rem .75rem;
+    font-size: .875rem;
+    border-color: var(--border-color);
+    vertical-align: middle;
+}
+
+.spec-label {
+    width: 45%;
+    color: var(--bs-secondary-color);
+    font-weight: 500;
+}
+
+/* ===== Ad Card ===== */
+.ad-card {
+    transition: transform .2s, box-shadow .2s;
+}
+
+.ad-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, .1) !important;
+}
+
+.ad-img-wrap {
+    height: 160px;
+    overflow: hidden;
+}
+
+.ad-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform .3s;
+}
+
+.ad-card:hover .ad-img {
+    transform: scale(1.05);
+}
+
+/* ===== Dealer Card ===== */
+.dealer-card {
+    transition: background .2s;
+}
+
+.dealer-card:hover {
+    background: var(--bs-secondary-bg) !important;
+}
+
+.dealer-icon {
+    width: 42px;
+    height: 42px;
+    flex-shrink: 0;
+}
+
+/* ===== Article Card ===== */
+.article-card {
+    transition: transform .2s, box-shadow .2s;
+}
+
+.article-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, .1) !important;
+}
+
+.article-img-wrap {
+    height: 180px;
+    overflow: hidden;
+}
+
+.article-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform .3s;
+}
+
+.article-card:hover .article-img {
+    transform: scale(1.05);
+}
+
+/* ===== Section Icon ===== */
+.section-icon {
+    width: 40px;
+    height: 40px;
+    flex-shrink: 0;
+}
+
+/* ===== Action Buttons ===== */
+.btn-fav.active {
+    background: var(--bs-danger);
+    color: #fff;
+    border-color: var(--bs-danger);
+}
+
+.btn-compare.active {
+    background: var(--bs-primary);
+    color: #fff;
+    border-color: var(--bs-primary);
+}
+
+/* Mobile-first: horizontal scroll for ads list (no scrollbar visible) */
+.ads-scroll {
+    flex-wrap: nowrap;
+    /* prevent wrapping so it becomes a horizontal row */
+    overflow-x: auto;
+    /* enable horizontal scroll */
+    overflow-y: hidden;
+    -webkit-overflow-scrolling: touch;
+    /* smooth scrolling on iOS */
+    scrollbar-width: none;
+    /* Firefox hide scrollbar */
+    padding-bottom: .25rem;
+    /* small space to avoid shadow clipping */
+}
+
+/* Chrome/Safari/Edge hide scrollbar */
+.ads-scroll::-webkit-scrollbar {
+    display: none;
+}
+
+/* Make each card have a fixed-ish width on mobile so it scrolls nicely */
+.ads-scroll>[class*="col-"] {
+    flex: 0 0 auto;
+    width: 78%;
+    /* you can change: 80%, 85%, 70% ... */
+    max-width: 320px;
+    /* optional: keep cards from getting too wide */
+}
+
+/* Desktop (>=768px): revert to normal grid behavior */
+@media (min-width: 768px) {
+    .ads-scroll {
+        flex-wrap: wrap;
+        overflow: visible;
+        padding-bottom: 0;
+    }
+
+    .ads-scroll>[class*="col-"] {
+        flex: initial;
+        width: auto;
+        max-width: none;
+    }
+}
+
+
+/* ===== Responsive - فقط دسکتاپ ===== */
+@media (min-width: 768px) {
+    .main-img-wrap {
+        height: 380px;
+    }
+
+    .thumb-item {
+        width: 80px;
+        height: 62px;
+    }
+}

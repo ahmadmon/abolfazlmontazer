@@ -1,0 +1,516 @@
+/* =============================================
+   ads/index.css  —  صفحه لیست آگهی‌ها
+   ============================================= */
+
+/* ---------- Action Bar ---------- */
+.ads-action-bar {
+    background-color: var(--nav-bg);
+    border-color: var(--border-color) !important;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.btn-post-ad {
+    background-color: var(--main-red);
+    border-color: var(--main-red);
+    color: #fff;
+    font-size: 0.85rem;
+    white-space: nowrap;
+    border-radius: 8px;
+}
+
+.btn-post-ad:hover {
+    background-color: var(--red-btn-hover);
+    border-color: var(--red-btn-hover);
+    color: #fff;
+}
+
+/* ---------- Search ---------- */
+.ads-search-wrapper .input-group {
+    border-radius: 10px;
+    overflow: hidden;
+    border: 1px solid var(--border-color);
+    background-color: var(--second-bg);
+}
+
+.ads-search-wrapper .search-icon-wrap {
+    background-color: var(--second-bg);
+    border: none;
+    color: var(--main-txt-color);
+}
+
+.ads-search-input {
+    background-color: var(--second-bg);
+    border: none;
+    color: var(--main-txt-color);
+    font-size: 0.9rem;
+    direction: rtl;
+}
+
+.ads-search-input:focus {
+    background-color: var(--second-bg);
+    color: var(--main-txt-color);
+    box-shadow: none;
+}
+
+.ads-search-input::placeholder {
+    color: #888;
+}
+
+/* ---------- Icon Buttons (bell / heart) ---------- */
+.btn-icon-action {
+    background: transparent;
+    border: none;
+    color: var(--main-txt-color);
+    font-size: 1.2rem;
+    padding: 4px 6px;
+    transition: color 0.2s;
+}
+
+.btn-icon-action:hover {
+    color: var(--main-red);
+}
+
+/* ---------- Breadcrumb ---------- */
+.ads-breadcrumb {
+    font-size: 0.82rem;
+    direction: rtl;
+}
+
+.ads-breadcrumb .breadcrumb-item a {
+    color: #888;
+    text-decoration: none;
+}
+
+.ads-breadcrumb .breadcrumb-item.active {
+    color: var(--main-txt-color);
+}
+
+/* ---------- Page Title ---------- */
+.ads-page-title {
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: var(--main-txt-color);
+    direction: rtl;
+}
+
+.ads-result-count {
+    font-size: 0.85rem;
+    color: #888;
+    direction: rtl;
+}
+
+/* ---------- Save Search ---------- */
+.btn-save-search {
+    background-color: transparent;
+    border: 1px solid var(--border-color);
+    color: var(--main-txt-color);
+    font-size: 0.85rem;
+    border-radius: 20px;
+    padding: 5px 14px;
+    transition: border-color 0.2s, color 0.2s;
+}
+
+.btn-save-search:hover {
+    border-color: var(--main-red);
+    color: var(--main-red);
+}
+
+/* ---------- Active Filters ---------- */
+.active-filters-bar {
+    direction: rtl;
+}
+
+.active-filters-label {
+    font-size: 0.82rem;
+    color: #888;
+    white-space: nowrap;
+}
+
+.active-filter-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    border: 1px solid var(--border-color);
+    border-radius: 20px;
+    padding: 4px 12px;
+    font-size: 0.82rem;
+    color: var(--main-txt-color);
+    background-color: transparent;
+    direction: rtl;
+}
+
+.btn-close-filter {
+    background: transparent;
+    border: none;
+    padding: 0;
+    margin: 0;
+    color: #888;
+    font-size: 1rem;
+    line-height: 1;
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    transition: color 0.2s;
+}
+
+.btn-close-filter:hover {
+    color: var(--main-red);
+}
+
+/* ---------- Featured Section ---------- */
+.featured-section {
+    background-color: var(--second-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    padding: 16px;
+    direction: rtl;
+}
+
+.featured-title {
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--main-txt-color);
+}
+
+.featured-crown {
+    font-size: 1.2rem;
+}
+
+.featured-slider {
+    overflow-x: auto;          /* ← این مهم‌ترینه */
+    scroll-behavior: smooth;
+    display: flex;             /* ← اگه نداری اضافه کن */
+    gap: 12px;                 /* ← هر مقداری که داری */
+    scrollbar-width: none;     /* مخفی کردن scrollbar در Firefox */
+}
+
+.featured-slider::-webkit-scrollbar {
+    display: none;             /* مخفی کردن scrollbar در Chrome */
+}
+
+.featured-card {
+    width: 200px;
+    flex-shrink: 0;            /* ← این هم لازمه */
+}
+
+/* ---------- Slider Nav Buttons ---------- */
+.btn-slider-nav {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 10;
+    background-color: var(--second-bg);
+    border: 1px solid var(--border-color);
+    color: var(--main-txt-color);
+    border-radius: 50%;
+    width: 36px;
+    height: 36px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+    transition: background-color 0.2s;
+}
+
+.btn-slider-nav:hover {
+    background-color: var(--main-red);
+    border-color: var(--main-red);
+    color: #fff;
+}
+
+.btn-slider-prev {
+    right: -12px;
+}
+
+.btn-slider-next {
+    left: -12px;
+}
+
+.btn-slider-nav:disabled {
+    opacity: 0.3;
+    cursor: default;
+    pointer-events: none;
+}
+
+/* ---------- Ads Card ---------- */
+.ads-card {
+    background: var(--card-color);
+    border: 1px solid var(--border-color);
+    border-radius: 10px;
+    overflow: hidden;
+    transition: transform 0.2s, box-shadow 0.2s;
+    cursor: pointer;
+}
+
+.ads-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+}
+
+.ads-card-img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+}
+
+.ads-card-body {
+    padding: 10px 12px;
+    direction: rtl;
+}
+
+.ads-card-title {
+    font-size: 0.88rem;
+    font-weight: 600;
+    color: var(--main-txt-color);
+    margin-bottom: 4px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.ads-card-meta {
+    font-size: 0.75rem;
+    color: #888;
+    margin-bottom: 2px;
+}
+
+.ads-card-city {
+    font-size: 0.75rem;
+    color: #888;
+    margin-bottom: 4px;
+}
+
+.ads-card-price {
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: #4caf50;
+    margin-bottom: 0;
+}
+
+/* ---------- Badges ---------- */
+.badge-featured {
+    background-color: #7c3aed;
+    color: #fff;
+}
+
+.badge-urgent {
+    background-color: var(--main-red);
+    color: #fff;
+}
+
+.badge-installment {
+    background-color: #2563eb;
+    color: #fff;
+}
+
+.badge-ad-type {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    font-size: 0.72rem;
+    padding: 3px 8px;
+    border-radius: 6px;
+}
+
+/* ---------- Wishlist Button ---------- */
+.btn-wishlist {
+    position: absolute;
+    top: 8px;
+    left: 8px;
+    background-color: rgba(0, 0, 0, 0.45);
+    border: none;
+    color: #fff;
+    border-radius: 50%;
+    width: 30px;
+    height: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+    font-size: 0.85rem;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+.btn-wishlist:hover {
+    background-color: var(--main-red);
+    color: #fff;
+}
+
+/* ---------- Sort & View ---------- */
+.sort-label {
+    font-size: 0.82rem;
+    color: #888;
+    white-space: nowrap;
+}
+
+.btn-sort {
+    background: transparent;
+    border: 1px solid var(--border-color);
+    color: #888;
+    font-size: 0.8rem;
+    border-radius: 20px;
+    padding: 4px 12px;
+    transition: border-color 0.2s, color 0.2s;
+}
+
+.btn-sort:hover {
+    border-color: var(--main-red);
+    color: var(--main-red);
+}
+
+.btn-sort-active {
+    border-color: var(--main-red);
+    color: var(--main-red);
+}
+
+.btn-view-toggle {
+    background: transparent;
+    border: 1px solid var(--border-color);
+    color: #888;
+    border-radius: 8px;
+    width: 36px;
+    height: 36px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+    transition: border-color 0.2s, color 0.2s;
+}
+
+.btn-view-toggle:hover,
+.btn-view-toggle.active {
+    border-color: var(--main-red);
+    color: var(--main-red);
+}
+
+/* ---------- Compare Bar ---------- */
+.compare-bar {
+    background-color: var(--second-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    padding: 12px 16px;
+    direction: rtl;
+}
+
+.compare-thumb {
+    width: 48px;
+    height: 36px;
+    object-fit: cover;
+    border-radius: 6px;
+    border: 1px solid var(--border-color);
+}
+
+.compare-item-title {
+    font-size: 0.8rem;
+    color: var(--main-txt-color);
+}
+
+.compare-item-year {
+    font-size: 0.72rem;
+    color: #888;
+}
+
+.btn-compare-remove {
+    background: transparent;
+    border: none;
+    color: #888;
+    padding: 0;
+    font-size: 1rem;
+    line-height: 1;
+    transition: color 0.2s;
+}
+
+.btn-compare-remove:hover {
+    color: var(--main-red);
+}
+
+.btn-compare-action {
+    background-color: var(--main-red);
+    border: none;
+    color: #fff;
+    font-size: 0.88rem;
+    border-radius: 8px;
+    padding: 8px 20px;
+    white-space: nowrap;
+    transition: background-color 0.2s;
+}
+
+.btn-compare-action:hover {
+    background-color: var(--red-btn-hover);
+    color: #fff;
+}
+
+/* ---------- Pagination ---------- */
+.ads-pagination .page-link {
+    background-color: var(--second-bg);
+    border-color: var(--border-color);
+    color: var(--main-txt-color);
+    font-size: 0.85rem;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+.ads-pagination .page-link:hover {
+    background-color: var(--main-red);
+    border-color: var(--main-red);
+    color: #fff;
+}
+
+.ads-pagination .page-item.active .page-link {
+    background-color: var(--main-red);
+    border-color: var(--main-red);
+    color: #fff;
+}
+
+/* ---------- Load More ---------- */
+.btn-load-more {
+    background-color: transparent;
+    border: 1px solid var(--border-color);
+    color: var(--main-txt-color);
+    font-size: 0.88rem;
+    border-radius: 8px;
+    padding: 8px 28px;
+    transition: border-color 0.2s, color 0.2s;
+}
+
+.btn-load-more:hover {
+    border-color: var(--main-red);
+    color: var(--main-red);
+}
+
+/* ---------- List View Mode ---------- */
+.ads-grid.list-view .ads-col {
+    flex: 0 0 100%;
+    max-width: 100%;
+}
+
+.ads-grid.list-view .ads-card {
+    flex-direction: row;
+}
+
+.ads-grid.list-view .ads-card-img {
+    width: 180px;
+    height: 120px;
+    flex-shrink: 0;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 576px) {
+    .ads-page-title {
+        font-size: 1.1rem;
+    }
+
+    .featured-card {
+        width: 160px;
+    }
+
+    .ads-card-img {
+        height: 120px;
+    }
+
+    .btn-sort {
+        font-size: 0.72rem;
+        padding: 3px 8px;
+    }
+}

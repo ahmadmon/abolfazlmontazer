@@ -1,0 +1,286 @@
+/* =============================================
+   نمایندگی‌های فروش
+   ============================================= */
+
+/* ---------- Header ---------- */
+.de-header {
+    border-bottom: 1px solid var(--border-color);
+    padding-bottom: 0.8rem;
+}
+
+.de-page-title {
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: var(--main-txt-color);
+}
+
+.de-page-subtitle {
+    font-size: 0.85rem;
+    color: #888;
+}
+
+/* ---------- Filter Bar ---------- */
+.de-filter-bar {
+    background: var(--card-color);
+    border: 1px solid var(--border-color);
+}
+
+.de-search-wrap,
+.de-filter-select {
+    position: relative;
+}
+
+.de-search-wrap > i,
+.de-filter-select > i {
+    position: absolute;
+    right: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #777;
+    font-size: 0.95rem;
+    z-index: 2;
+}
+
+.de-search-wrap .form-control,
+.de-filter-select .form-select {
+    background-color: var(--second-bg);
+    border: 1px solid var(--border-color);
+    color: var(--main-txt-color);
+    border-radius: 10px;
+    padding-right: 2.4rem;
+    font-size: 0.85rem;
+}
+
+.de-search-wrap .form-control::placeholder {
+    color: #888;
+}
+
+.de-search-wrap .form-control:focus,
+.de-filter-select .form-select:focus {
+    box-shadow: none;
+    border-color: var(--main-red);
+    background-color: var(--second-bg);
+    color: var(--main-txt-color);
+}
+
+.de-filter-btn {
+    background-color: var(--main-red);
+    border: none;
+    color: #fff;
+    border-radius: 10px;
+    font-size: 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.de-filter-btn:hover {
+    background-color: var(--red-btn-hover);
+    color: #fff;
+}
+
+/* ---------- Stats ---------- */
+.de-stat-card {
+    background: var(--card-color);
+    border: 1px solid var(--border-color);
+    padding: 0.9rem 0.5rem;
+    text-align: center;
+    height: 100%;
+}
+
+.de-stat-icon {
+    font-size: 1.2rem;
+    color: var(--main-red);
+    margin-bottom: 0.2rem;
+}
+
+.de-stat-num {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: var(--main-txt-color);
+    line-height: 1.3;
+}
+
+.de-stat-label {
+    font-size: 0.7rem;
+    color: #999;
+}
+
+/* ---------- Dealer Card ---------- */
+.de-card {
+    background: var(--card-color);
+    border: 1px solid var(--border-color);
+    padding: 1rem;
+    transition: transform 0.2s, box-shadow 0.2s, border-color 0.2s;
+}
+
+.de-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+    border-color: var(--main-red);
+}
+
+.de-card-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    margin-bottom: 0.8rem;
+}
+
+.de-logo-wrap {
+    width: 68px;
+    height: 52px;
+    border-radius: 10px;
+    background: #f5f5f5;
+    border: 1px solid var(--border-color);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 6px;
+}
+
+.de-logo {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+}
+
+.de-verified-badge {
+    background-color: rgba(40, 167, 69, 0.15);
+    color: #2ecc71;
+    font-size: 0.68rem;
+    font-weight: 600;
+    border-radius: 20px;
+    padding: 3px 9px;
+    white-space: nowrap;
+}
+
+.de-card-name {
+    font-size: 0.95rem;
+    font-weight: 700;
+    color: var(--main-txt-color);
+    margin-bottom: 0.2rem;
+    line-height: 1.5;
+}
+
+.de-card-brand {
+    font-size: 0.75rem;
+    color: var(--main-red);
+    font-weight: 600;
+}
+
+.de-card-info p {
+    font-size: 0.75rem;
+    color: #999;
+    line-height: 1.7;
+    display: flex;
+    align-items: flex-start;
+}
+
+.de-card-info p i {
+    color: var(--main-red);
+    flex-shrink: 0;
+    margin-top: 3px;
+}
+
+.de-card-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-top: 1px solid var(--border-color);
+    padding-top: 0.7rem;
+}
+
+.de-products-count {
+    font-size: 0.72rem;
+    color: #888;
+}
+
+.de-call-btn {
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    background-color: var(--main-red);
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    font-size: 0.95rem;
+    transition: background-color 0.2s;
+}
+
+.de-call-btn:hover {
+    background-color: var(--red-btn-hover);
+    color: #fff;
+}
+
+/* ---------- Pagination ---------- */
+.de-pagination .page-link {
+    background-color: var(--second-bg);
+    border-color: var(--border-color);
+    color: var(--main-txt-color);
+    font-size: 0.85rem;
+}
+
+.de-pagination .page-link:hover {
+    background-color: var(--main-red);
+    border-color: var(--main-red);
+    color: #fff;
+}
+
+.de-pagination .page-item.active .page-link {
+    background-color: var(--main-red);
+    border-color: var(--main-red);
+    color: #fff;
+}
+
+/* ---------- CTA ---------- */
+.de-cta {
+    background: linear-gradient(135deg, #0d0d1a 0%, #2d0a3e 100%);
+    border: 1px solid #3a1a5e;
+}
+
+.de-cta-title {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: #fff;
+}
+
+.de-cta-desc {
+    font-size: 0.82rem;
+    color: #bbb;
+    line-height: 1.7;
+}
+
+.de-cta-btn {
+    background-color: var(--main-red);
+    border: none;
+    color: #fff;
+    border-radius: 10px;
+    font-weight: 600;
+    padding: 0.6rem;
+}
+
+.de-cta-btn:hover {
+    background-color: var(--red-btn-hover);
+    color: #fff;
+}
+
+/* ---------- Responsive ---------- */
+@media (min-width: 768px) {
+    .de-page-title {
+        font-size: 1.5rem;
+    }
+}
+
+@media (max-width: 576px) {
+    .de-page-title {
+        font-size: 1.15rem;
+    }
+
+    .de-stat-num {
+        font-size: 0.95rem;
+    }
+}

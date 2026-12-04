@@ -1,0 +1,287 @@
+/* =============================================
+   تعمیرگاه‌های سیار
+   ============================================= */
+
+/* ---------- Header ---------- */
+.rep-header {
+    border-bottom: 1px solid var(--border-color);
+    padding-bottom: 0.8rem;
+}
+
+.rep-page-title {
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: var(--main-txt-color);
+}
+
+.rep-page-subtitle {
+    font-size: 0.85rem;
+    color: #888;
+}
+
+/* ---------- Filter Bar ---------- */
+.rep-filter-bar {
+    background: var(--card-color);
+    border: 1px solid var(--border-color);
+}
+
+.rep-search-wrap,
+.rep-filter-select {
+    position: relative;
+}
+
+.rep-search-wrap > i,
+.rep-filter-select > i {
+    position: absolute;
+    right: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #777;
+    font-size: 0.95rem;
+    z-index: 2;
+}
+
+.rep-search-wrap .form-control,
+.rep-filter-select .form-select {
+    background-color: var(--second-bg);
+    border: 1px solid var(--border-color);
+    color: var(--main-txt-color);
+    border-radius: 10px;
+    padding-right: 2.4rem;
+    font-size: 0.85rem;
+}
+
+.rep-search-wrap .form-control::placeholder {
+    color: #888;
+}
+
+.rep-search-wrap .form-control:focus,
+.rep-filter-select .form-select:focus {
+    box-shadow: none;
+    border-color: var(--main-red);
+    background-color: var(--second-bg);
+    color: var(--main-txt-color);
+}
+
+.rep-filter-btn {
+    background-color: var(--main-red);
+    border: none;
+    color: #fff;
+    border-radius: 10px;
+    font-size: 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.rep-filter-btn:hover {
+    background-color: var(--red-btn-hover);
+    color: #fff;
+}
+
+/* ---------- Repairman Card ---------- */
+.rep-card {
+    background: var(--card-color);
+    border: 1px solid var(--border-color);
+    padding: 1rem;
+    transition: transform 0.2s, box-shadow 0.2s, border-color 0.2s;
+}
+
+.rep-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+    border-color: var(--main-red);
+}
+
+.rep-card-top {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 8px;
+    margin-bottom: 0.7rem;
+}
+
+.rep-photo-wrap {
+    width: 64px;
+    height: 64px;
+}
+
+.rep-photo {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid var(--border-color);
+}
+
+.rep-online-dot {
+    position: absolute;
+    bottom: 2px;
+    right: 2px;
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background-color: #2ecc71;
+    border: 2px solid var(--main-bg);
+}
+
+.rep-verified-badge {
+    background-color: rgba(40, 167, 69, 0.15);
+    color: #2ecc71;
+    font-size: 0.66rem;
+    font-weight: 600;
+    border-radius: 20px;
+    padding: 3px 8px;
+    white-space: nowrap;
+}
+
+.rep-name {
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--main-txt-color);
+    margin-bottom: 0.1rem;
+}
+
+.rep-business {
+    font-size: 0.78rem;
+    color: var(--main-red);
+    font-weight: 600;
+}
+
+.rep-rating {
+    color: #ffb400;
+    font-weight: 700;
+    font-size: 0.82rem;
+}
+
+.rep-reviews {
+    font-size: 0.72rem;
+    color: #888;
+}
+
+.rep-exp {
+    font-size: 0.7rem;
+    color: #888;
+    background-color: var(--second-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 6px;
+    padding: 2px 7px;
+}
+
+.rep-area {
+    font-size: 0.76rem;
+    color: #999;
+}
+
+.rep-area i {
+    color: var(--main-red);
+}
+
+.rep-service-chip {
+    background-color: var(--second-bg);
+    border: 1px solid var(--border-color);
+    color: #bbb;
+    font-size: 0.68rem;
+    border-radius: 6px;
+    padding: 2px 8px;
+    white-space: nowrap;
+}
+
+.rep-call-btn {
+    background-color: var(--second-bg);
+    border: 1px solid var(--border-color);
+    color: var(--main-txt-color);
+    font-size: 0.78rem;
+    border-radius: 10px;
+    padding: 0.5rem;
+    white-space: nowrap;
+}
+
+.rep-call-btn:hover {
+    border-color: var(--main-red);
+    color: var(--main-red);
+}
+
+.rep-order-btn {
+    background-color: var(--main-red);
+    border: none;
+    color: #fff;
+    font-size: 0.78rem;
+    border-radius: 10px;
+    padding: 0.5rem;
+    white-space: nowrap;
+}
+
+.rep-order-btn:hover {
+    background-color: var(--red-btn-hover);
+    color: #fff;
+}
+
+/* ---------- Pagination ---------- */
+.rep-pagination .page-link {
+    background-color: var(--second-bg);
+    border-color: var(--border-color);
+    color: var(--main-txt-color);
+    font-size: 0.85rem;
+}
+
+.rep-pagination .page-link:hover {
+    background-color: var(--main-red);
+    border-color: var(--main-red);
+    color: #fff;
+}
+
+.rep-pagination .page-item.active .page-link {
+    background-color: var(--main-red);
+    border-color: var(--main-red);
+    color: #fff;
+}
+
+/* ---------- CTA ---------- */
+.rep-cta {
+    background: linear-gradient(135deg, #0d0d1a 0%, #0a2e1a 60%, #0d3d24 100%);
+    border: 1px solid #1a5e3a;
+}
+
+.rep-cta-title {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: #fff;
+}
+
+.rep-cta-title i {
+    color: #2ecc71;
+}
+
+.rep-cta-desc {
+    font-size: 0.82rem;
+    color: #bbb;
+    line-height: 1.7;
+}
+
+.rep-cta-btn {
+    background-color: #2ecc71;
+    border: none;
+    color: #fff;
+    border-radius: 10px;
+    font-weight: 600;
+    padding: 0.6rem;
+}
+
+.rep-cta-btn:hover {
+    background-color: #27ae60;
+    color: #fff;
+}
+
+/* ---------- Responsive ---------- */
+@media (min-width: 768px) {
+    .rep-page-title {
+        font-size: 1.5rem;
+    }
+}
+
+@media (max-width: 576px) {
+    .rep-page-title {
+        font-size: 1.15rem;
+    }
+}
